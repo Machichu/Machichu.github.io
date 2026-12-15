@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matías Rodríguez portfolio</title>
+<meta name="claude:search" content="Portfolio personal bilingüe (español e inglés) de un desarrollador full stack: presentación, proyectos con enlaces a repositorios y demo, experiencia laboral, tecnologías y contacto. Diseño en bloques de color verde esmeralda, rosa pálido y negro, con la ilustración de una laptop mostrando un dashboard de ventas. Página de CV, sitio personal de programador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0f0d,#eef6f1);--mut:light-dark(#3d4743,#a9bdb3);--em:#00a86b;--emd:light-dark(#00895a,#2fd394);--pk:light-dark(#ffd6e0,#3a1f29);--pkink:light-dark(#0b0f0d,#ffe3ea);--line:light-dark(#0b0f0d,#2a4a3c);--card:light-dark(#fff,#08201a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em}
+h2{font-size:clamp(32px,4vw,46px);letter-spacing:-.015em;margin-bottom:28px}
+h3{font-size:21px;line-height:1.2}
+p{margin:0 0 12px;max-width:66ch}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav .lg{display:flex;border:2px solid var(--line);border-radius:8px;overflow:hidden}nav .lg button{font:inherit;font-weight:800;min-height:40px;min-width:46px;border:0;background:transparent;color:var(--ink);cursor:pointer}nav .lg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}nav .lg button:focus-visible{outline:3px solid var(--em);outline-offset:-3px}
+nav b{font-weight:800;margin-right:auto;font-size:18px}
+nav .links{display:flex;gap:4px 18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:600;padding:8px 0}
+nav .links a:hover{color:var(--emd)}
+.hero{background:var(--em);color:#04140d}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{font-size:clamp(19px,2.2vw,24px);font-weight:600;margin:14px 0 10px}
+.hero p{font-size:17.5px}
+.where{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.chip{background:#04140d;color:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14.5px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid #04140d;border-radius:10px;font-weight:800;text-decoration:none;background:#04140d;color:#fff}
+.btn.alt{background:transparent;color:#04140d}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--pk);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+.art{width:100%;height:auto;display:block}
+.feat{background:var(--pk);color:var(--pkink)}
+.feat .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.feat ul{margin:6px 0 20px;padding-left:20px}
+.feat li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.tag{border:1.5px solid currentColor;border-radius:6px;padding:2px 9px;font-size:14px;font-weight:600}
+.feat .btn{border-color:var(--pkink);background:var(--pkink);color:var(--pk)}
+.feat .btn.alt{background:transparent;color:var(--pkink)}
+.kicker{font-weight:800;color:var(--emd);margin-bottom:10px}
+.feat .kicker{color:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card p{color:var(--mut);margin:0;font-size:16px}
+.card .tags{margin-top:auto;padding-top:6px}
+.card .tag{border-color:var(--line)}
+.card .lk{display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:800}
+.card .lk a{color:var(--emd);text-decoration:none;padding:6px 0}
+.card .lk a:hover{text-decoration:underline}
+.team{font-size:13.5px;font-weight:600;color:var(--mut)}
+.exp{border-top:2px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;padding:18px 0;border-bottom:1.5px solid var(--line)}
+.tl li:first-child{padding-top:0}
+.tl .when{font-weight:800;color:var(--emd)}
+.tl h3{margin-bottom:4px}
+.tl .org{font-weight:600;margin-bottom:6px}
+.tl p{color:var(--mut);margin:0}
+.stack h3{font-size:17px;margin:0 0 8px}
+.stack .g{margin-bottom:20px}
+.stack .tag{border-color:var(--line)}
+.lang{display:grid;gap:10px}
+.lang div{display:flex;justify-content:space-between;gap:12px;border-bottom:1.5px solid var(--line);padding-bottom:8px}
+.lang span{color:var(--mut)}
+footer{background:#04140d;color:#eef6f1}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end}
+footer h2{color:#fff}
+footer .rows a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1.5px solid #2a4a3c;text-decoration:none;font-weight:600;font-size:17px}
+footer .rows a span:last-child{color:#2fd394;overflow-wrap:anywhere;text-align:right}
+footer .rows a:hover span:first-child{color:#2fd394}
+footer small{display:block;margin-top:28px;color:#a9bdb3;font-size:14px}
+@media(max-width:820px){
+ .hero .in,.feat .in,.two,footer .in{grid-template-columns:minmax(0,1fr)}
+ .tl li{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){nav .links{gap:2px 14px;font-size:15px}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+ <b>Matías Rodríguez</b>
+ <div class="links"><a href="#proyectos" data-t="nProj"></a><a href="#experiencia" data-t="nExp"></a><a href="#stack" data-t="nStack"></a><a href="#contacto" data-t="nCont"></a></div>
+ <div class="lg" role="group" aria-label="Idioma / Language"><button id="b-es" type="button" lang="es">ES</button><button id="b-en" type="button" lang="en">EN</button></div>
+</div></nav>
+
+<header class="hero band"><div class="in">
+ <div>
+  <h1>Matías Rodríguez</h1>
+  <div class="role" data-t="role"></div>
+  <p data-t="intro1"></p>
+  <p data-t="intro2"></p>
+  <div class="where"><span class="chip" data-t="c1"></span><span class="chip" data-t="c2"></span><span class="chip" data-t="c3"></span></div>
+  <div class="btns">
+   <a class="btn" href="https://machichu.github.io/dashboard-ventas-demo/" data-t="demo"></a>
+   <a class="btn alt" href="https://github.com/Machichu">GitHub</a>
+   <a class="btn alt" href="https://www.linkedin.com/in/matias-rodriguez-088z4/">LinkedIn</a>
+  </div>
+ </div>
+ <svg class="art" viewBox="0 0 640 470" role="img" aria-label="Laptop mostrando el dashboard de ventas: indicadores, gráfico de líneas, barras por sucursal y gráfico de dona">
+  <defs>
+   <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f6f3"/></linearGradient>
+   <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a24"/><stop offset="1" stop-color="#04140d"/></linearGradient>
+   <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3d35"/><stop offset="1" stop-color="#0d1c16"/></linearGradient>
+   <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00a86b" stop-opacity=".35"/><stop offset="1" stop-color="#00a86b" stop-opacity="0"/></linearGradient>
+  </defs>
+  <ellipse cx="320" cy="448" rx="300" ry="16" fill="#04140d" opacity=".22"/>
+  <rect x="58" y="20" width="524" height="356" rx="18" fill="url(#body)"/>
+  <rect x="62" y="22" width="516" height="3" rx="1.5" fill="#4b6358"/>
+  <rect x="78" y="38" width="484" height="320" rx="6" fill="url(#scr)"/>
+  <rect x="78" y="38" width="484" height="34" rx="6" fill="#04140d"/>
+  <rect x="78" y="58" width="484" height="14" fill="#04140d"/>
+  <circle cx="96" cy="55" r="5" fill="#ff8fa3"/><circle cx="112" cy="55" r="5" fill="#ffd6e0"/><circle cx="128" cy="55" r="5" fill="#00a86b"/>
+  <text x="150" y="60" fill="#eef6f1" font-family="Schibsted Grotesk,sans-serif" font-size="13" font-weight="800">Dashboard de ventas</text>
+  <g font-family="Schibsted Grotesk,sans-serif">
+   <rect x="92" y="84" width="104" height="22" rx="5" fill="#e6f5ee"/><text x="100" y="99" font-size="10.5" fill="#04140d" font-weight="600">Categoría ▾</text>
+   <rect x="202" y="84" width="104" height="22" rx="5" fill="#e6f5ee"/><text x="210" y="99" font-size="10.5" fill="#04140d" font-weight="600">Sucursal ▾</text>
+   <rect x="312" y="84" width="124" height="22" rx="5" fill="#e6f5ee"/><text x="320" y="99" font-size="10.5" fill="#04140d" font-weight="600">Ene – Dic ▾</text>
+   <g>
+    <rect x="92" y="116" width="108" height="52" rx="7" fill="#fff" stroke="#cfe3d9"/><text x="102" y="133" font-size="9.5" fill="#4b6358">Ventas totales</text><rect x="102" y="142" width="70" height="14" rx="3" fill="#04140d"/>
+    <rect x="208" y="116" width="108" height="52" rx="7" fill="#fff" stroke="#cfe3d9"/><text x="218" y="133" font-size="9.5" fill="#4b6358">Unidades</text><rect x="218" y="142" width="54" height="14" rx="3" fill="#04140d"/>
+    <rect x="324" y="116" width="108" height="52" rx="7" fill="#fff" stroke="#cfe3d9"/><text x="334" y="133" font-size="9.5" fill="#4b6358">Mediana diaria</text><rect x="334" y="142" width="62" height="14" rx="3" fill="#00a86b"/>
+    <rect x="440" y="116" width="108" height="52" rx="7" fill="#fff" stroke="#cfe3d9"/><text x="450" y="133" font-size="9.5" fill="#4b6358">Desvío estándar</text><rect x="450" y="142" width="46" height="14" rx="3" fill="#04140d"/>
+   </g>
+   <rect x="92" y="178" width="282" height="166" rx="8" fill="#fff" stroke="#cfe3d9"/>
+   <text x="104" y="196" font-size="10.5" fill="#04140d" font-weight="800">Evolución mensual</text>
+   <g stroke="#e3eee8"><line x1="104" y1="226" x2="362" y2="226"/><line x1="104" y1="262" x2="362" y2="262"/><line x1="104" y1="298" x2="362" y2="298"/><line x1="104" y1="330" x2="362" y2="330"/></g>
+   <path d="M104 238 C124 232 134 252 152 258 S184 276 200 286 S232 300 250 292 S282 270 300 250 S336 214 362 208 L362 330 L104 330 Z" fill="url(#area)"/>
+   <path d="M104 238 C124 232 134 252 152 258 S184 276 200 286 S232 300 250 292 S282 270 300 250 S336 214 362 208" fill="none" stroke="#00a86b" stroke-width="3" stroke-linecap="round"/>
+   <circle cx="362" cy="208" r="5" fill="#00a86b" stroke="#fff" stroke-width="2"/>
+   <rect x="382" y="178" width="166" height="80" rx="8" fill="#fff" stroke="#cfe3d9"/>
+   <text x="394" y="196" font-size="10.5" fill="#04140d" font-weight="800">Por sucursal</text>
+   <g fill="#04140d"><rect x="396" y="226" width="16" height="24" rx="2"/><rect x="420" y="212" width="16" height="38" rx="2"/><rect x="444" y="232" width="16" height="18" rx="2"/><rect x="468" y="206" width="16" height="44" rx="2" fill="#00a86b"/><rect x="492" y="220" width="16" height="30" rx="2"/><rect x="516" y="228" width="16" height="22" rx="2"/></g>
+   <rect x="382" y="266" width="166" height="78" rx="8" fill="#fff" stroke="#cfe3d9"/>
+   <text x="394" y="284" font-size="10.5" fill="#04140d" font-weight="800">Categorías</text>
+   <g transform="translate(508 312)" fill="none" stroke-width="12">
+    <circle r="20" stroke="#04140d"/>
+    <circle r="20" stroke="#00a86b" stroke-dasharray="52 126" transform="rotate(-90)"/>
+    <circle r="20" stroke="#ff8fa3" stroke-dasharray="28 126" stroke-dashoffset="-52" transform="rotate(-90)"/>
+   </g>
+   <g font-size="9.5" fill="#4b6358"><rect x="394" y="296" width="8" height="8" rx="2" fill="#00a86b"/><text x="406" y="304">Almacén</text><rect x="394" y="312" width="8" height="8" rx="2" fill="#ff8fa3"/><text x="406" y="320">Bebidas</text><rect x="394" y="328" width="8" height="8" rx="2" fill="#04140d"/><text x="406" y="336">Limpieza</text></g>
+  </g>
+  <path d="M18 380 H622 L600 414 Q596 420 588 420 H52 Q44 420 40 414 Z" fill="url(#base)"/>
+  <rect x="18" y="376" width="604" height="8" rx="4" fill="#4b6358"/>
+  <rect x="272" y="376" width="96" height="10" rx="5" fill="#1b2a24"/>
+ </svg>
+</div></header>
+
+<section class="feat band" id="proyectos"><div class="in">
+ <div>
+  <div class="kicker" data-t="fk"></div>
+  <h2 data-t="ft"></h2>
+  <p data-t="fd"></p>
+  <ul id="fl"></ul>
+  <div class="btns">
+   <a class="btn" href="https://machichu.github.io/dashboard-ventas-demo/" data-t="fopen"></a>
+   <a class="btn alt" href="https://github.com/Machichu/dashboard-ventas-demo" data-t="fcode"></a>
+  </div>
+ </div>
+ <div>
+  <h3 style="margin:8px 0 12px" data-t="tech"></h3>
+  <div class="tags" id="ftags"></div>
+  <h3 style="margin:28px 0 12px" data-t="struct"></h3>
+  <div class="lang" id="fstruct"></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="in">
+ <h2 data-t="more"></h2>
+ <div class="grid" id="projects"></div>
+</div></section>
+
+<section class="exp band" id="experiencia"><div class="in two">
+ <div>
+  <h2 data-t="expT"></h2>
+  <ul class="tl" id="tl"></ul>
+ </div>
+ <div class="stack" id="stack">
+  <h2 data-t="tech"></h2>
+  <div id="groups"></div>
+  <h3 style="margin-top:8px" data-t="langT"></h3>
+  <div class="lang" id="langs"></div>
+ </div>
+</div></section>
+
+<footer class="band" id="contacto"><div class="in">
+ <div>
+  <h2 data-t="talk"></h2>
+  <p data-t="seek"></p>
+ </div>
+ <div class="rows">
+  <a href="mailto:rmatias088@gmail.com"><span>Email</span><span>rmatias088@gmail.com</span></a>
+  <a href="https://www.linkedin.com/in/matias-rodriguez-088z4/"><span>LinkedIn</span><span>in/matias-rodriguez-088z4</span></a>
+  <a href="https://github.com/Machichu"><span>GitHub</span><span>github.com/Machichu</span></a>
+ </div>
+</div>
+<div class="in"><small data-t="foot"></small></div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tags=a=>a.map(t=>`<span class="tag">${esc(t)}</span>`).join('');
+const gh='https://github.com/Machichu/';
+const $=id=>document.getElementById(id);
+
+const T={
+es:{
+ title:'Matías Rodríguez · Desarrollador Full Stack',
+ nProj:'Proyectos',nExp:'Experiencia',nStack:'Tecnologías',nCont:'Contacto',
+ role:'Desarrollador Full Stack · Tecnólogo en Informática (UTEC)',
+ intro1:'Trabajo como desarrollador full stack freelance. Hoy construyo un dashboard en React para visualizar datos comerciales: gráficos interactivos, filtros por categoría, sucursal y fecha, cálculos estadísticos sobre datos de PostgreSQL y autenticación de usuarios con servicios SOAP.',
+ intro2:'Me interesan el desarrollo web, el backend y los videojuegos.',
+ c1:'Maldonado, Uruguay',c2:'Montevideo, Maldonado o remoto',c3:'Disponibilidad inmediata',
+ demo:'Ver demo en vivo',
+ fk:'Proyecto destacado · Demo en vivo',ft:'Dashboard de ventas',
+ fd:'Dashboard web para analizar las ventas de una cadena de comercios ficticia en Maldonado. Es una versión demo, con datos inventados, del tipo de dashboard que desarrollo en mi trabajo; no contiene código ni datos de ningún cliente.',
+ fl:['Filtros combinables por categoría, sucursal y rango de fechas.','Indicadores: ventas totales, unidades, promedio, mediana y desvío estándar de las ventas diarias.','Gráficos interactivos: evolución mensual, ventas por sucursal y participación por categoría.','Diseño responsive y datos generados con semilla fija, con estacionalidad de verano y fines de semana.','Cada push a main se compila y publica solo en GitHub Pages con GitHub Actions.'],
+ fopen:'Abrir la demo',fcode:'Ver el código',tech:'Tecnologías',struct:'Estructura',
+ fs:['Interfaz: filtros, KPIs, gráficos y tabla','Generador de datos ficticios','Cálculos estadísticos y agrupaciones'],
+ more:'Más proyectos',team:'En equipo · UTEC',solo:'UTEC',
+ p:[['Gestión de eventos deportivos','Proyecto del Taller .NET: sistema en .NET Aspire para gestionar carreras. Alta de carreras, inscripción de corredores, monitoreo en tiempo real y entrega de kits.'],['Sistema de gestión de envíos','Aplicación para administrar envíos: API REST en Laravel con base MariaDB y un frontend en Angular con TypeScript.'],['Plataforma de música','Proyecto de Programación de Aplicaciones en Java, con una versión web aparte.'],['Laboratorio de Programación Avanzada','Laboratorio final de la materia, desarrollado en C++.'],['Tareas .NET','Ejercicios y tareas del curso de .NET.']],
+ links:{repo:'Repositorio',front:'Frontend',api:'API',web:'Versión web'},
+ expT:'Experiencia y formación',
+ tl:[['Ago 2026 – hoy','Desarrollador Full Stack','Freelance · remoto','Dashboard en React, Vite, Recharts y Styled Components con datos de PostgreSQL; autenticación y validación de sesiones con servicios SOAP; trabajo con GitLab.'],['Mar 2024 – May 2025','Técnico en Software','Los Monos SAS','Soporte de hardware y software, instalación de sistemas operativos y armado de PC.'],['2022 – 2025','Tecnólogo en Informática','UTEC · egresado','Proyectos en equipo en Java, C++, .NET, Laravel y Angular.'],['Antes','Atención al cliente','Varios trabajos','Experiencia en trato directo con clientes.']],
+ g:['Frontend','Backend','Datos e integración','Herramientas'],
+ langT:'Idiomas',langs:[['Español','Nativo'],['Inglés','Avanzado · Cambridge FCE (B2)']],
+ talk:'Hablemos',seek:'Busco un puesto como desarrollador junior o semi-junior, presencial o híbrido en Montevideo o Maldonado, o remoto desde Uruguay.',
+ foot:'Matías Rodríguez · Tecnólogo en Informática (UTEC)'
+},
+en:{
+ title:'Matías Rodríguez · Full Stack Developer',
+ nProj:'Projects',nExp:'Experience',nStack:'Tech stack',nCont:'Contact',
+ role:'Full Stack Developer · IT Technologist (UTEC)',
+ intro1:'I work as a freelance full stack developer. I am currently building a React dashboard to visualize sales data: interactive charts, filters by category, branch and date, statistics over PostgreSQL data, and user authentication through SOAP services.',
+ intro2:'I am interested in web development, backend and video games.',
+ c1:'Maldonado, Uruguay',c2:'Montevideo, Maldonado or remote',c3:'Available now',
+ demo:'View live demo',
+ fk:'Featured project · Live demo',ft:'Sales dashboard',
+ fd:'A web dashboard to analyze sales for a fictional chain of stores in Maldonado. It is a demo version, with made-up data, of the kind of dashboard I build in my work; it contains no client code or data.',
+ fl:['Combinable filters by category, branch and date range.','KPIs: total sales, units, mean, median and standard deviation of daily sales.','Interactive charts: monthly trend, sales by branch and share by category.','Responsive design and seeded data generation, with summer and weekend seasonality.','Every push to main is built and deployed to GitHub Pages with GitHub Actions.'],
+ fopen:'Open the demo',fcode:'View the code',tech:'Tech stack',struct:'Structure',
+ fs:['UI: filters, KPIs, charts and table','Fictional data generator','Statistics and grouping'],
+ more:'More projects',team:'Team project · UTEC',solo:'UTEC',
+ p:[['Sports event management','.NET Workshop project: a .NET Aspire system to manage races. Race setup, runner registration, real-time tracking and kit delivery.'],['Shipping management system','An app to manage shipments: a Laravel REST API with a MariaDB database and an Angular frontend in TypeScript.'],['Music platform','Application Programming course project in Java, with a separate web version.'],['Advanced Programming lab','Final lab for the course, written in C++.'],['.NET coursework','Exercises and assignments from the .NET course.']],
+ links:{repo:'Repository',front:'Frontend',api:'API',web:'Web version'},
+ expT:'Experience and education',
+ tl:[['Aug 2026 – now','Full Stack Developer','Freelance · remote','React dashboard with Vite, Recharts and Styled Components over PostgreSQL data; authentication and session validation through SOAP services; GitLab workflow.'],['Mar 2024 – May 2025','Software Technician','Los Monos SAS','Hardware and software support, operating system installation and PC assembly.'],['2022 – 2025','IT Technologist (Tecnólogo en Informática)','UTEC · graduated','Team projects in Java, C++, .NET, Laravel and Angular.'],['Earlier','Customer service','Several jobs','Hands-on experience dealing directly with customers.']],
+ g:['Frontend','Backend','Data and integration','Tools'],
+ langT:'Languages',langs:[['Spanish','Native'],['English','Advanced · Cambridge FCE (B2)']],
+ talk:'Get in touch',seek:'I am looking for a junior or semi-junior developer role, on-site or hybrid in Montevideo or Maldonado, or remote from Uruguay.',
+ foot:'Matías Rodríguez · IT Technologist (UTEC)'
+}};
+
+const P=[
+ {s:['C#','.NET Aspire','HTML','SCSS'],team:1,l:[['repo','ProyectoNET']]},
+ {s:['Angular','TypeScript','Laravel','PHP','MariaDB','REST'],team:1,l:[['front','CourrierFront'],['api','CourrierAPI']]},
+ {s:['Java','Web'],team:1,l:[['repo','spotify'],['web','SpotifyWeb']]},
+ {s:['C++'],team:1,l:[['repo','Laboratorio-Programacion-Avanzada']]},
+ {s:['C#','.NET','HTML'],team:0,l:[['repo','Tareas.NET']]}
+];
+const G=[['React','Angular','JavaScript','TypeScript','HTML','CSS','Vite','Recharts'],['Java','C# / .NET','PHP / Laravel','Node.js','Python','C++'],['PostgreSQL','MySQL','MariaDB','REST APIs','SOAP'],['Git','GitHub','GitLab','GitHub Actions','Scrum']];
+$('ftags').innerHTML=tags(['React 18','Vite','Recharts','Styled Components','GitHub Actions','GitHub Pages']);
+
+function render(lang){
+ const t=T[lang];
+ document.documentElement.lang=lang;document.title=t.title;
+ for(const el of document.querySelectorAll('[data-t]'))el.textContent=t[el.dataset.t];
+ $('fl').innerHTML=t.fl.map(x=>`<li>${esc(x)}</li>`).join('');
+ $('fstruct').innerHTML=['App.jsx','data.js','stats.js'].map((f,i)=>`<div><b>${f}</b><span>${esc(t.fs[i])}</span></div>`).join('');
+ $('projects').innerHTML=P.map((p,i)=>`<article class="card">
+  <div class="team">${esc(p.team?t.team:t.solo)}</div>
+  <h3>${esc(t.p[i][0])}</h3>
+  <p>${esc(t.p[i][1])}</p>
+  <div class="lk">${p.l.map(([k,r])=>`<a href="${gh+encodeURIComponent(r)}">${esc(t.links[k])} →</a>`).join('')}</div>
+  <div class="tags">${tags(p.s)}</div>
+ </article>`).join('');
+ $('tl').innerHTML=t.tl.map(([w,ti,o,d])=>`<li><div class="when">${esc(w)}</div><div><h3>${esc(ti)}</h3><div class="org">${esc(o)}</div><p>${esc(d)}</p></div></li>`).join('');
+ $('groups').innerHTML=G.map((a,i)=>`<div class="g"><h3>${esc(t.g[i])}</h3><div class="tags">${tags(a)}</div></div>`).join('');
+ $('langs').innerHTML=t.langs.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('');
+ $('b-es').setAttribute('aria-pressed',lang==='es');$('b-en').setAttribute('aria-pressed',lang==='en');
+ try{localStorage.setItem('lang',lang)}catch(e){}
+}
+function fromHash(){const h=location.hash.slice(1);return h==='en'||h==='es'?h:null}
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+render(fromHash()||(saved==='en'?'en':'es'));
+$('b-es').addEventListener('click',()=>{render('es');try{history.replaceState(null,'','#es')}catch(e){}});
+$('b-en').addEventListener('click',()=>{render('en');try{history.replaceState(null,'','#en')}catch(e){}});
+window.addEventListener('hashchange',()=>{const l=fromHash();if(l)render(l)});
+}
+</script>
+</body>
+</html>
